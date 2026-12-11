@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marcus Medina · Small programs, games and scripts</title>
+  <meta name="description" content="Small programs, games and scripts made for fun: a Swedish weather cast, an electricity price helper, a C64 adventure port and handy terminal tools.">
+  <link rel="canonical" href="https://marcusmedina.github.io/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F6F4FB" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#12102A" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Marcus Medina · Small programs, games and scripts">
+  <meta property="og:description" content="Things I build for fun: weather, electricity prices, a C64 adventure port and terminal tools.">
+  <meta property="og:url" content="https://marcusmedina.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23A0A0FF'/%3E%3Crect x='4' y='4' width='24' height='24' fill='%234040E0'/%3E%3Crect x='9' y='20' width='6' height='4' fill='%23E6E6FF'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/pixelify-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family: "Pixelify Sans"; src: url("fonts/pixelify-sans.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+    @font-face { font-family: "Instrument Sans"; src: url("fonts/instrument-sans.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+
+    :root {
+      color-scheme: light dark;
+      --paper: #F6F4FB;
+      --ink: #1B1530;
+      --muted: #53496B;
+      --link: #3535C8;
+      --line: #CFC8E4;
+      --c64-blue: #4040E0;
+      --c64-edge: #A0A0FF;
+      --c64-text: #E6E6FF;
+      --bar-1: #A0A0FF;
+      --bar-2: #E08040;
+      --bar-3: #50B050;
+      --bar-4: #B050B0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #12102A;
+        --ink: #ECE9FA;
+        --muted: #B3ACCF;
+        --link: #A9A9FF;
+        --line: #332E5C;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Instrument Sans", system-ui, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.55;
+      overflow-wrap: break-word;
+    }
+    a { color: var(--link); text-underline-offset: 0.2em; }
+    a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+    .wrap { width: min(1000px, 100% - 40px); margin-inline: auto; }
+
+    /* The one loud thing: a Commodore 64 boot screen. */
+    .screen-frame { padding-block: clamp(16px, 4vw, 48px) clamp(32px, 5vw, 56px); }
+    .screen {
+      background: var(--c64-blue);
+      color: var(--c64-text);
+      border: clamp(14px, 3.5vw, 40px) solid var(--c64-edge);
+      padding: clamp(24px, 5vw, 56px) clamp(20px, 4vw, 48px);
+      font-family: "Pixelify Sans", ui-monospace, monospace;
+      min-height: clamp(260px, 42vw, 420px);
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    h1 { margin: 0 0 14px; font-size: clamp(2.5rem, 9vw, 5.5rem); line-height: 1; font-weight: 600; letter-spacing: 0.01em; }
+    .tagline { margin: 0 0 clamp(24px, 4vw, 40px); font-size: clamp(1.25rem, 3.2vw, 1.875rem); line-height: 1.25; max-width: 24em; text-wrap: balance; }
+    .ready { margin: 0; font-size: clamp(1.25rem, 3.2vw, 1.875rem); }
+    .cursor { display: inline-block; width: 0.6em; height: 1em; margin-left: 0.25em; vertical-align: -0.12em; background: var(--c64-text); animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+
+    section { padding-block: clamp(28px, 4vw, 48px); border-top: 1px solid var(--line); }
+    section .wrap { display: grid; gap: 12px 48px; }
+    @media (min-width: 800px) { section .wrap { grid-template-columns: 220px 1fr; } }
+    h2 {
+      margin: 0; font-family: "Pixelify Sans", monospace; font-weight: 600; font-size: 1.75rem; line-height: 1.15;
+      display: flex; align-items: flex-start; gap: 12px; align-self: start;
+    }
+    @media (min-width: 800px) { h2 { position: sticky; top: 24px; } }
+    h2::before { content: ""; flex: none; width: 14px; height: 14px; margin-top: 0.3em; background: var(--bar); }
+    #web { --bar: var(--bar-1); }
+    #play { --bar: var(--bar-2); }
+    #tools { --bar: var(--bar-3); }
+    #libs { --bar: var(--bar-4); }
+
+    .items { list-style: none; margin: 0; padding: 0; }
+    .items li { padding-block: 14px; border-top: 1px dotted var(--line); }
+    .items li:first-child { border-top: 0; padding-top: 0; }
+    .items a.name { display: inline-flex; align-items: center; min-height: 44px; font-size: 1.1875rem; font-weight: 650; }
+    .items p { margin: 0; color: var(--muted); max-width: 40em; }
+    .items .sv { font-size: 0.9375rem; }
+    .plain-links { margin: 0; display: flex; flex-wrap: wrap; gap: 0 24px; }
+    .plain-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+    .libs-text { margin: 0 0 4px; color: var(--muted); max-width: 40em; }
+
+    footer { border-top: 1px solid var(--line); padding-block: 28px 56px; color: var(--muted); font-size: 0.9375rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 4px 28px; align-items: center; justify-content: space-between; }
+    footer nav a { display: inline-flex; align-items: center; min-height: 44px; margin-right: 18px; }
+  </style>
+</head>
+<body>
+  <header class="screen-frame">
+    <div class="wrap">
+      <div class="screen">
+        <h1>Marcus Medina</h1>
+        <p class="tagline">Small programs, games and scripts, made for fun.</p>
+        <p class="ready" aria-hidden="true">READY.<span class="cursor"></span></p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="web" aria-labelledby="h-web">
+      <div class="wrap">
+        <h2 id="h-web">Open in the browser</h2>
+        <ul class="items">
+          <li>
+            <a class="name" href="https://marcusmedina.github.io/spooky-vader/">Spooky väder</a>
+            <p>Two little grey men under a UFO get dressed and do something fitting for today's weather in Sweden. <span class="sv">In Swedish.</span></p>
+          </li>
+          <li>
+            <a class="name" href="https://marcusmedina.github.io/elpris/">Elpris</a>
+            <p>Electricity prices at a glance, with a hint for when to run the machine. <span class="sv">In Swedish.</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="play" aria-labelledby="h-play">
+      <div class="wrap">
+        <h2 id="h-play">Games and toys</h2>
+        <ul class="items">
+          <li>
+            <a class="name" href="https://github.com/MarcusMedina/DrakulasSlott">DrakulasSlott</a>
+            <p>A C# port of an old Swedish C64 text adventure. The original game is in the public domain.</p>
+          </li>
+          <li>
+            <a class="name" href="https://github.com/MarcusMedina/icebreakers">Icebreakers</a>
+            <p>Conversation-starter cards for people who find it hard to begin. Installable, works offline, in Swedish and English.</p>
+          </li>
+          <li>
+            <a class="name" href="https://github.com/MarcusMedina/Duck_events">Duck_events</a>
+            <p>A Bash greeter: an ASCII duck and today's geeky events, from Star Trek premieres to pagan holidays.</p>
+          </li>
+          <li>
+            <a class="name" href="https://github.com/MarcusMedina/DatePalindrome">DatePalindrome</a>
+            <p>A script from a bored afternoon at work. It generates a CSV you can import into Google Calendar.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="tools" aria-labelledby="h-tools">
+      <div class="wrap">
+        <h2 id="h-tools">Terminal tools</h2>
+        <ul class="items">
+          <li>
+            <a class="name" href="https://github.com/MarcusMedina/github-dependabot-toolkit">github-dependabot-toolkit</a>
+            <p>Bulk-manage Dependabot alerts, security features and pull requests across every repo you own, using the gh CLI.</p>
+          </li>
+          <li>
+            <a class="name" href="https://github.com/MarcusMedina/Claude_Desktop_Linux">Claude_Desktop_Linux</a>
+            <p>Install, update and uninstall scripts for Claude Desktop on Linux. Beta.</p>
+          </li>
+          <li>
+            <a class="name" href="https://github.com/MarcusMedina/terminal_multi_ai">terminal_multi_ai</a>
+            <p>A guide and script for installing several AI tools in WSL or Linux.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="libs" aria-labelledby="h-libs">
+      <div class="wrap">
+        <h2 id="h-libs">.NET libraries</h2>
+        <div>
+          <p class="libs-text">My NuGet packages for unit conversion, text helpers and more have their own page. Most also have a small Demo repo here on GitHub.</p>
+          <p class="plain-links">
+            <a href="https://marcusmedinapro.github.io/">Browse the packages</a>
+            <a href="https://github.com/MarcusMedina?tab=repositories&amp;q=Demo&amp;type=source">See the demos</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Made by Marcus Medina.</span>
+      <nav aria-label="Elsewhere">
+        <a href="https://marcusmedina.pro">marcusmedina.pro</a>
+        <a href="https://github.com/MarcusMedina">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
