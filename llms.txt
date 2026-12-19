@@ -4,15 +4,16 @@
 
 ## Sites
 
-- [Elevator pitch](https://marcusmedina.github.io/Elevatorpitch/): Ett kortspel för grupper där du pitchar dig själv. Varje bild har en fråga, och en valfri timer på 30 eller 60 sekunder gör det till en hissfärd.
-- [Änglakatten](https://marcusmedina.github.io/anglakatten/): Orakelkort med änglakatter och guider. Dra ett kort och läs vad det säger. Gratis i webbläsaren, på svenska och engelska.
-- [Asfalt 64](https://marcusmedina.github.io/asfalt64/): Ett litet racingspel i Commodore 64-stil. Styr med piltangenterna, gas med upp eller mellanslag, broms med ner. Gratis i webbläsaren.
-- [Elpris](https://marcusmedina.github.io/elpris/): Elpriset just nu och bästa tid att köra disk- och tvättmaskinen. Installerbar app som visar pris per tidsintervall.
+- [Elevator pitch](https://marcusmedina.github.io/Elevatorpitch/): A card game for groups where you pitch yourself. Each picture has a question, and an optional 30 or 60 second timer turns it into an elevator ride.
+- [Änglakatten](https://marcusmedina.github.io/anglakatten/): Oracle cards with angel cats and guides. Draw a card and read what it says. Free in your browser, in English and Swedish.
+- [Asfalt 64](https://marcusmedina.github.io/asfalt64/): A small road-racing game in the style of the Commodore 64. Steer with the arrow keys, gas with up or space, brake with down. Free in your browser.
+- [Elpris](https://marcusmedina.github.io/elpris/): Swedish electricity price right now and the best time to run the dishwasher or washing machine. An installable app that shows the price per time interval.
 - [Icebreakers](https://marcusmedina.github.io/icebreakers/): Conversation starter for shy people: draw a card and share something that fits the picture.
-- [Kattarot](https://marcusmedina.github.io/kattarot/): Tarotkort ritade med katter. Dra ett kort eller tre och läs vad de säger. Gratis i webbläsaren, på svenska och engelska.
-- [Sagokort](https://marcusmedina.github.io/sagokort/): Sagokort för att berätta en saga tillsammans, för en till fyra spelare. Dra slumpade karaktärer, saker, platser och lyckliga slut.
-- [Spökjakt](https://marcusmedina.github.io/spokjakt/): Ett labyrintspel i dimma: ett drag leder dig mot utgången, spöken följer din doft och en pill vänder jakten. Gratis i webbläsaren.
-- [Spooky väder](https://marcusmedina.github.io/spooky-vader/): Två små grå gubbar under en UFO som klär sig och gör något passande efter dagens väder i Sverige.
+- [Kattarot](https://marcusmedina.github.io/kattarot/): A tarot deck drawn with cats. Draw one card or three and read what they say. Free in your browser, in English and Swedish.
+- [Sagokort](https://marcusmedina.github.io/sagokort/): Story cards for telling a tale together, for one to four players. Draw random characters, things, places and happy endings. Free in your browser.
+- [Shake the Tree](https://marcusmedina.github.io/shake-the-tree/): A Christmas tree toy: drag the star sideways and let go. The tree sways while baubles, squirrels, cats and other random things fly out. Free, in your browser.
+- [Spökjakt](https://marcusmedina.github.io/spokjakt/): A maze game in the fog: a draught leads you towards the exit, ghosts follow your scent and a pill turns the chase. Free in your browser.
+- [Spooky väder](https://marcusmedina.github.io/spooky-vader/): Two little grey men under a UFO who dress and act for the weather in Sweden. Weather data from SMHI.
 
 ## About
 
