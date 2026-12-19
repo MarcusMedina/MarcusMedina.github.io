@@ -1,0 +1,20 @@
+{
+  "name": "Marcus Medina",
+  "title": "Marcus Medina · Small programs, games and scripts",
+  "description": "Small programs, games and scripts made for fun: a Swedish weather cast, an electricity price helper, a C64 adventure port and handy terminal tools.",
+  "tagline": "Small programs, games and scripts",
+  "languages": [
+    "en"
+  ],
+  "schema_type": "WebSite",
+  "bg": "#12102A",
+  "fg": "#F1EFFD",
+  "keywords": [
+    "games",
+    "tools",
+    "scripts"
+  ],
+  "listed": false,
+  "url": "https://marcusmedina.github.io/",
+  "social_description": "Things I build for fun: weather, electricity prices, a C64 adventure port and terminal tools."
+}

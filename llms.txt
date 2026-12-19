@@ -1,0 +1,19 @@
+# Marcus Medina
+
+> Small programs, games and scripts made for fun: a Swedish weather cast, an electricity price helper, a C64 adventure port and handy terminal tools.
+
+## Sites
+
+- [Elevator pitch](https://marcusmedina.github.io/Elevatorpitch/): Ett kortspel för grupper där du pitchar dig själv. Varje bild har en fråga, och en valfri timer på 30 eller 60 sekunder gör det till en hissfärd.
+- [Änglakatten](https://marcusmedina.github.io/anglakatten/): Orakelkort med änglakatter och guider. Dra ett kort och läs vad det säger. Gratis i webbläsaren, på svenska och engelska.
+- [Asfalt 64](https://marcusmedina.github.io/asfalt64/): Ett litet racingspel i Commodore 64-stil. Styr med piltangenterna, gas med upp eller mellanslag, broms med ner. Gratis i webbläsaren.
+- [Elpris](https://marcusmedina.github.io/elpris/): Elpriset just nu och bästa tid att köra disk- och tvättmaskinen. Installerbar app som visar pris per tidsintervall.
+- [Icebreakers](https://marcusmedina.github.io/icebreakers/): Conversation starter for shy people: draw a card and share something that fits the picture.
+- [Kattarot](https://marcusmedina.github.io/kattarot/): Tarotkort ritade med katter. Dra ett kort eller tre och läs vad de säger. Gratis i webbläsaren, på svenska och engelska.
+- [Sagokort](https://marcusmedina.github.io/sagokort/): Sagokort för att berätta en saga tillsammans, för en till fyra spelare. Dra slumpade karaktärer, saker, platser och lyckliga slut.
+- [Spökjakt](https://marcusmedina.github.io/spokjakt/): Ett labyrintspel i dimma: ett drag leder dig mot utgången, spöken följer din doft och en pill vänder jakten. Gratis i webbläsaren.
+- [Spooky väder](https://marcusmedina.github.io/spooky-vader/): Två små grå gubbar under en UFO som klär sig och gör något passande efter dagens väder i Sverige.
+
+## About
+
+Author: Marcus Ackre Medina (https://marcusmedina.github.io/). Source: https://github.com/MarcusMedina . Free to use; see each repository for its licence.
