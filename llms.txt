@@ -17,6 +17,7 @@
 - [Shake the Tree](https://marcusmedina.github.io/shake-the-tree/): A Christmas tree toy: drag the star sideways and let go. The tree sways while baubles, squirrels, cats and other random things fly out. Free, in your browser.
 - [Spökjakt](https://marcusmedina.github.io/spokjakt/): A maze game in the fog: a draught leads you towards the exit, ghosts follow your scent and a pill turns the chase. Free in your browser.
 - [Spooky väder](https://marcusmedina.github.io/spooky-vader/): Two little grey men under a UFO who dress and act for the weather in Sweden. Weather data from SMHI.
+- [The Window](https://marcusmedina.github.io/Kungsbacka-window/): A calm view through a window in Kungsbacka, with birds, slow traffic and people walking their dogs, following the real time of day and season.
 
 ## About
 
