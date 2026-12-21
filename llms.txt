@@ -4,6 +4,7 @@
 
 ## Sites
 
+- [Cursed Snow Globe](https://marcusmedina.github.io/snowglobe/): A snow globe with a village drained of colour: shake it, step inside and catch three spirits. In English and Swedish.
 - [Elevator pitch](https://marcusmedina.github.io/Elevatorpitch/): A card game for groups where you pitch yourself. Each picture has a question, and an optional 30 or 60 second timer turns it into an elevator ride.
 - [Änglakatten](https://marcusmedina.github.io/anglakatten/): Oracle cards with angel cats and guides. Draw a card and read what it says. Free in your browser, in English and Swedish.
 - [Asfalt 64](https://marcusmedina.github.io/asfalt64/): A small road-racing game in the style of the Commodore 64. Steer with the arrow keys, gas with up or space, brake with down. Free in your browser.
