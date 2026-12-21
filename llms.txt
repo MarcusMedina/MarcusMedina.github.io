@@ -4,16 +4,19 @@
 
 ## Sites
 
-- [Cursed Snow Globe](https://marcusmedina.github.io/snowglobe/): A snow globe with a village drained of colour: shake it, step inside and catch three spirits. In English and Swedish.
-- [Elevator pitch](https://marcusmedina.github.io/Elevatorpitch/): A card game for groups where you pitch yourself. Each picture has a question, and an optional 30 or 60 second timer turns it into an elevator ride.
 - [Änglakatten](https://marcusmedina.github.io/anglakatten/): Oracle cards with angel cats and guides. Draw a card and read what it says. Free in your browser, in English and Swedish.
 - [Asfalt 64](https://marcusmedina.github.io/asfalt64/): A small road-racing game in the style of the Commodore 64. Steer with the arrow keys, gas with up or space, brake with down. Free in your browser.
+- [Cursed Snow Globe](https://marcusmedina.github.io/snowglobe/): A snow globe with a village drained of colour: shake it, step inside and catch three spirits. In English and Swedish.
+- [Developer Tools](https://marcusmedina.github.io/dev-tools/): C# and Java class generator, JWT, JSON, regex, cron and other developer helpers. In English and Swedish.
+- [Elevator pitch](https://marcusmedina.github.io/Elevatorpitch/): A card game for groups where you pitch yourself. Each picture has a question, and an optional 30 or 60 second timer turns it into an elevator ride.
 - [Elpris](https://marcusmedina.github.io/elpris/): Swedish electricity price right now and the best time to run the dishwasher or washing machine. An installable app that shows the price per time interval.
 - [Icebreakers](https://marcusmedina.github.io/icebreakers/): Conversation starter for shy people: draw a card and share something that fits the picture.
 - [Kattarot](https://marcusmedina.github.io/kattarot/): A tarot deck drawn with cats. Draw one card or three and read what they say. Free in your browser, in English and Swedish.
 - [Kulkedja](https://marcusmedina.github.io/kulkedja/): A marble chain-reaction puzzle: fire a marble into a tube whose back marble matches, and the marble it pushes out keeps the chain going. Free in your browser, in English and Swedish.
+- [Network Tools](https://marcusmedina.github.io/net-tools/): See your IP address and location, or work out a subnet, including what Azure reserves. In English and Swedish.
 - [Paper Twin](https://marcusmedina.github.io/paper-twin/): Type an IP address and meet its paper doll; the same address always gets the same look and pose. In English and Swedish.
 - [Paw Twin](https://marcusmedina.github.io/paw-twin/): Type an IP address and meet its cat or dog; the same address always gets the same pet. In English and Swedish.
+- [Privacy Tools](https://marcusmedina.github.io/privacy-tools/): Passwords, photo metadata removal, QR codes and calendar files, made in your browser. In English and Swedish.
 - [Sagokort](https://marcusmedina.github.io/sagokort/): Story cards for telling a tale together, for one to four players. Draw random characters, things, places and happy endings. Free in your browser.
 - [Shake the Tree](https://marcusmedina.github.io/shake-the-tree/): A Christmas tree toy: drag the star sideways and let go. The tree sways while baubles, squirrels, cats and other random things fly out. Free, in your browser.
 - [Spökjakt](https://marcusmedina.github.io/spokjakt/): A maze game in the fog: a draught leads you towards the exit, ghosts follow your scent and a pill turns the chase. Free in your browser.
